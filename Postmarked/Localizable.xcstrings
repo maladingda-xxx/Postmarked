@@ -1,0 +1,399 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@, %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@，%@"
+          }
+        }
+      }
+    },
+    "A letter to your future self" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写给未来的自己"
+          }
+        }
+      }
+    },
+    "Appearance" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "外观"
+          }
+        }
+      }
+    },
+    "Available since %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 起可以开封"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+
+    },
+    "Delete" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除"
+          }
+        }
+      }
+    },
+    "Delete letter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除信件"
+          }
+        }
+      }
+    },
+    "Delete this letter?" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "删除这封信？"
+          }
+        }
+      }
+    },
+    "Discard letter" : {
+
+    },
+    "Discard this letter?" : {
+
+    },
+    "Envelope" : {
+
+    },
+    "Hello, world!" : {
+
+    },
+    "Keep letter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "保留信件"
+          }
+        }
+      }
+    },
+    "Keep writing" : {
+
+    },
+    "Letter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "信件"
+          }
+        }
+      }
+    },
+    "Letter body" : {
+
+    },
+    "Letter could not be deleted" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时无法删除信件"
+          }
+        }
+      }
+    },
+    "Letter sealed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "信件已封存"
+          }
+        }
+      }
+    },
+    "Letter title" : {
+
+    },
+    "Mailbox" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "信箱"
+          }
+        }
+      }
+    },
+    "Midnight Letters" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "深夜来信"
+          }
+        }
+      }
+    },
+    "Morning Stationery" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "晨间信纸"
+          }
+        }
+      }
+    },
+    "New letter" : {
+
+    },
+    "OK" : {
+
+    },
+    "Open letter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开信件"
+          }
+        }
+      }
+    },
+    "Opened" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已开封"
+          }
+        }
+      }
+    },
+    "Opened status could not be saved" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "暂时无法保存开封状态"
+          }
+        }
+      }
+    },
+    "Opens %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 开封"
+          }
+        }
+      }
+    },
+    "Opens on" : {
+
+    },
+    "Play recording" : {
+
+    },
+    "Play voice message" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "播放语音"
+          }
+        }
+      }
+    },
+    "Postmark Archive" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "邮戳档案"
+          }
+        }
+      }
+    },
+    "Preview of %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@预览"
+          }
+        }
+      }
+    },
+    "Ready to open" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "可以开封"
+          }
+        }
+      }
+    },
+    "Record voice message" : {
+
+    },
+    "Remove recording" : {
+
+    },
+    "Seal letter" : {
+
+    },
+    "Sealed" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "已封存"
+          }
+        }
+      }
+    },
+    "Sealing letter" : {
+
+    },
+    "Settings" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "设置"
+          }
+        }
+      }
+    },
+    "Stop playback" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "停止播放"
+          }
+        }
+      }
+    },
+    "Stop preview" : {
+
+    },
+    "Stop recording" : {
+
+    },
+    "The letter is still in your mailbox. Try deleting it again." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这封信仍在信箱里，请再试一次。"
+          }
+        }
+      }
+    },
+    "Theme preview" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "主题预览"
+          }
+        }
+      }
+    },
+    "This recording could not be played." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这段语音暂时无法播放。"
+          }
+        }
+      }
+    },
+    "This recording is unavailable." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "这段语音已无法读取。"
+          }
+        }
+      }
+    },
+    "Waiting for microphone access" : {
+
+    },
+    "Write a letter" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写信"
+          }
+        }
+      }
+    },
+    "Write a message, record one, or do both." : {
+
+    },
+    "Write a note or record your voice, then choose when to open it." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写几句话或录一段声音，然后选一个开封时间。"
+          }
+        }
+      }
+    },
+    "Written %@" : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ 写下"
+          }
+        }
+      }
+    },
+    "You can read your letter now. It may still appear as ready to open in your mailbox." : {
+      "localizations" : {
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "现在可以读这封信。它可能仍显示在信箱的可开封分组中。"
+          }
+        }
+      }
+    },
+    "Your letter" : {
+
+    }
+  },
+  "version" : "1.0"
+}

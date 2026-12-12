@@ -6,8 +6,19 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXContainerItemProxy section */
+		7AF00000000000000000000B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 55E60D262FCB234E0091B8B9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 55E60D2D2FCB234E0091B8B9;
+			remoteInfo = Postmarked;
+		};
+/* End PBXContainerItemProxy section */
+
 /* Begin PBXFileReference section */
 		55E60D2E2FCB234E0091B8B9 /* Postmarked.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Postmarked.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7AF000000000000000000001 /* PostmarkedUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = PostmarkedUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -16,10 +27,22 @@
 			path = Postmarked;
 			sourceTree = "<group>";
 		};
+		7AF000000000000000000002 /* PostmarkedUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = PostmarkedUITests;
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		55E60D2B2FCB234E0091B8B9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AF000000000000000000003 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +56,7 @@
 			isa = PBXGroup;
 			children = (
 				55E60D302FCB234E0091B8B9 /* Postmarked */,
+				7AF000000000000000000002 /* PostmarkedUITests */,
 				55E60D2F2FCB234E0091B8B9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -41,6 +65,7 @@
 			isa = PBXGroup;
 			children = (
 				55E60D2E2FCB234E0091B8B9 /* Postmarked.app */,
+				7AF000000000000000000001 /* PostmarkedUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -70,6 +95,27 @@
 			productReference = 55E60D2E2FCB234E0091B8B9 /* Postmarked.app */;
 			productType = "com.apple.product-type.application";
 		};
+		7AF000000000000000000004 /* PostmarkedUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7AF000000000000000000008 /* Build configuration list for PBXNativeTarget "PostmarkedUITests" */;
+			buildPhases = (
+				7AF000000000000000000005 /* Sources */,
+				7AF000000000000000000003 /* Frameworks */,
+				7AF000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7AF000000000000000000007 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				7AF000000000000000000002 /* PostmarkedUITests */,
+			);
+			name = PostmarkedUITests;
+			productName = PostmarkedUITests;
+			productReference = 7AF000000000000000000001 /* PostmarkedUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -83,6 +129,10 @@
 					55E60D2D2FCB234E0091B8B9 = {
 						CreatedOnToolsVersion = 26.5;
 					};
+					7AF000000000000000000004 = {
+						CreatedOnToolsVersion = 27.2;
+						TestTargetID = 55E60D2D2FCB234E0091B8B9;
+					};
 				};
 			};
 			buildConfigurationList = 55E60D292FCB234E0091B8B9 /* Build configuration list for PBXProject "Postmarked" */;
@@ -91,6 +141,7 @@
 			knownRegions = (
 				en,
 				Base,
+				"zh-Hans",
 			);
 			mainGroup = 55E60D252FCB234E0091B8B9;
 			minimizedProjectReferenceProxies = 1;
@@ -100,12 +151,20 @@
 			projectRoot = "";
 			targets = (
 				55E60D2D2FCB234E0091B8B9 /* Postmarked */,
+				7AF000000000000000000004 /* PostmarkedUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		55E60D2C2FCB234E0091B8B9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7AF000000000000000000006 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -122,7 +181,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		7AF000000000000000000005 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7AF000000000000000000007 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 55E60D2D2FCB234E0091B8B9 /* Postmarked */;
+			targetProxy = 7AF00000000000000000000B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		55E60D372FCB23500091B8B9 /* Debug */ = {
@@ -256,6 +330,7 @@
 				DEVELOPMENT_TEAM = 8922XT76JJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Postmarked needs microphone access to record voice messages.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -288,6 +363,7 @@
 				DEVELOPMENT_TEAM = 8922XT76JJ;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Postmarked needs microphone access to record voice messages.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -310,6 +386,30 @@
 			};
 			name = Release;
 		};
+		7AF000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dingjiayuan.Postmarked.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Postmarked;
+			};
+			name = Debug;
+		};
+		7AF00000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = com.dingjiayuan.Postmarked.UITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Postmarked;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -327,6 +427,15 @@
 			buildConfigurations = (
 				55E60D3A2FCB23500091B8B9 /* Debug */,
 				55E60D3B2FCB23500091B8B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7AF000000000000000000008 /* Build configuration list for PBXNativeTarget "PostmarkedUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7AF000000000000000000009 /* Debug */,
+				7AF00000000000000000000A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

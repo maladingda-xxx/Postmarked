@@ -1,0 +1,151 @@
+<style>
+  #postmarked-looks .pm-stage {
+    display: grid;
+    place-items: center;
+    min-height: 34rem;
+    box-sizing: border-box;
+    padding: 2rem 0.65rem 3.5rem;
+  }
+  #postmarked-looks .pm-stage[hidden],
+  #postmarked-looks [data-screen][hidden] { display: none; }
+  #postmarked-looks .pm-phone {
+    box-sizing: border-box;
+    width: min(100%, 22rem);
+    min-height: 28rem;
+    padding: 1.35rem 1.2rem;
+    border-radius: 1.45rem;
+    background: var(--pm-page);
+    color: var(--pm-ink);
+    border: 1px solid var(--pm-line);
+    font: 400 0.94rem/1.5 -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  }
+  #postmarked-looks .pm-day {
+    --pm-page: #f4f7f6; --pm-ink: #192c39; --pm-muted: #48606c;
+    --pm-paper: #ffffff; --pm-line: #cbd6d9; --pm-accent: #234e68;
+    --pm-on-accent: #ffffff; --pm-envelope: #dce9eb; --pm-fold: #c0d5d9;
+  }
+  #postmarked-looks .pm-archive {
+    --pm-page: #ece8db; --pm-ink: #322a24; --pm-muted: #60544b;
+    --pm-paper: #faf6ea; --pm-line: #c7bcab; --pm-accent: #822d3b;
+    --pm-on-accent: #ffffff; --pm-envelope: #e7d7ba; --pm-fold: #d4bf9d;
+  }
+  #postmarked-looks .pm-night {
+    --pm-page: #151d2e; --pm-ink: #eef0f4; --pm-muted: #b2c0d8;
+    --pm-paper: #202b41; --pm-line: #414e65; --pm-accent: #edce84;
+    --pm-on-accent: #212b3f; --pm-envelope: #2c3b56; --pm-fold: #435474;
+  }
+  #postmarked-looks .pm-brand { font-weight: 500; color: var(--pm-muted); margin: 0 0 0.45rem; }
+  #postmarked-looks .pm-phone h2 { color: var(--pm-ink); font-family: inherit; font-size: 1.85rem; font-weight: 630; line-height: 1.2; margin: 0 0 1.25rem; }
+  #postmarked-looks .pm-archive h2,
+  #postmarked-looks .pm-archive .pm-letter-title,
+  #postmarked-looks .pm-archive .pm-reading { font-family: "Songti SC", "Noto Serif CJK SC", Georgia, serif; }
+  #postmarked-looks .pm-feature { position: relative; padding: 1rem; background: var(--pm-paper); }
+  #postmarked-looks .pm-day .pm-feature { border-radius: 0.8rem; border: 1px solid var(--pm-line); }
+  #postmarked-looks .pm-archive .pm-feature { border: 1px solid var(--pm-line); border-inline-start: 4px solid var(--pm-accent); }
+  #postmarked-looks .pm-night .pm-feature { padding: 1rem 0; background: transparent; border-block: 1px solid var(--pm-line); }
+  #postmarked-looks .pm-status,
+  #postmarked-looks .pm-date { color: var(--pm-muted); font-size: 0.82rem; margin: 0; }
+  #postmarked-looks .pm-letter-title { font-size: 1.18rem; font-weight: 620; margin: 0.25rem 0 0.15rem; }
+  #postmarked-looks .pm-feature-heading { display: grid; grid-template-columns: minmax(0, 1fr) 3rem; gap: 0.55rem; align-items: center; }
+  #postmarked-looks .pm-night .pm-feature-heading { grid-template-columns: 1fr; }
+  #postmarked-looks .pm-night .pm-envelope { grid-row: 1; width: 6.25rem; height: 3.75rem; margin: 0 auto 0.45rem; }
+  #postmarked-looks .pm-envelope {
+    width: 3rem;
+    height: 2rem;
+    position: relative;
+    background: var(--pm-envelope);
+    border-radius: 0.2rem;
+    overflow: hidden;
+  }
+  #postmarked-looks .pm-envelope::before { content: ""; position: absolute; inset: 0; background: var(--pm-fold); clip-path: polygon(0 0, 100% 0, 50% 62%); }
+  #postmarked-looks .pm-envelope::after { content: ""; position: absolute; top: 61%; left: 50%; width: 0.45rem; height: 0.45rem; transform: translate(-50%,-50%); background: var(--pm-accent); border-radius: 50%; }
+  #postmarked-looks .pm-archive .pm-envelope::after { width: 0.72rem; height: 0.72rem; }
+  #postmarked-looks button.pm-action,
+  #postmarked-looks button.pm-back { font: inherit; min-height: 44px; padding: 0.3rem 0.9rem; border: 0; }
+  #postmarked-looks button.pm-action { margin-top: 0.75rem; background: var(--pm-accent); color: var(--pm-on-accent); border-radius: 0.5rem; }
+  #postmarked-looks .pm-archive button.pm-action { border-radius: 0.16rem; }
+  #postmarked-looks .pm-night button.pm-action { width: 100%; }
+  #postmarked-looks button.pm-back { padding-inline: 0; background: transparent; color: var(--pm-accent); margin-bottom: 0.5rem; }
+  #postmarked-looks .pm-list { margin: 0.8rem 0 0; padding: 0; list-style: none; }
+  #postmarked-looks .pm-list li { padding: 0.6rem 0; }
+  #postmarked-looks .pm-list li + li { border-top: 1px solid var(--pm-line); }
+  #postmarked-looks .pm-archive .pm-list .pm-status { border: 1px solid var(--pm-line); padding: 0.1rem 0.3rem; }
+  #postmarked-looks .pm-list p { margin: 0.22rem 0 0; }
+  #postmarked-looks .pm-reading { background: var(--pm-paper); padding: 1rem; border: 1px solid var(--pm-line); }
+  #postmarked-looks .pm-reading p { margin: 0.75rem 0 0; }
+  @media (max-width: 370px) {
+    #postmarked-looks .pm-stage { padding-inline: 0.45rem; min-height: 35rem; }
+    #postmarked-looks .pm-phone { padding-inline: 0.9rem; }
+  }
+</style>
+
+<div id="postmarked-looks" class="viz-carousel viz-dotted-background" aria-label="Postmarked 信箱设计" data-previous-label="上一种风格" data-next-label="下一种风格">
+  <section class="pm-stage" data-variant="晨间信纸" aria-label="晨间信纸">
+    <article class="pm-phone pm-day" aria-label="信箱" data-accent="#234e68"></article>
+  </section>
+  <section class="pm-stage" data-variant="邮戳档案" aria-label="邮戳档案" hidden>
+    <article class="pm-phone pm-archive" aria-label="信箱" data-accent="#822d3b"></article>
+  </section>
+  <section class="pm-stage" data-variant="深夜来信" aria-label="深夜来信" hidden>
+    <article class="pm-phone pm-night" aria-label="信箱" data-accent="#edce84"></article>
+  </section>
+</div>
+
+<template id="postmarked-look-content">
+    <div data-screen="mailbox">
+      <p class="pm-brand">Postmarked</p>
+      <h2>信箱</h2>
+      <section class="pm-feature" aria-label="可以开封的信">
+        <div class="pm-feature-heading">
+          <div>
+            <p class="pm-status">可以开封</p>
+            <h3 class="pm-letter-title">写给一年后的我</h3>
+            <p class="pm-date">2026 年 12 月 11 日到期</p>
+          </div>
+          <div class="pm-envelope" aria-hidden="true"></div>
+        </div>
+        <button class="pm-action cursor-interaction" type="button" data-show="reading">打开信件</button>
+      </section>
+      <ul class="pm-list">
+        <li><span class="pm-status">已封存</span><p>留给明年春天 <span class="pm-date">· 3 月 20 日开封</span></p></li>
+        <li><span class="pm-status">已开封</span><p>关于那次搬家 <span class="pm-date">· 9 月 1 日开封</span></p></li>
+      </ul>
+    </div>
+    <div data-screen="reading" hidden>
+      <button class="pm-back cursor-interaction" type="button" data-show="mailbox">返回信箱</button>
+      <div class="pm-reading">
+        <h2>写给一年后的我</h2>
+        <p class="pm-date">写于 2025 年 12 月 11 日</p>
+        <p>希望你还记得搬进新家那天。窗帘还没装，傍晚的光照在地板上，你坐在纸箱旁吃了第一顿饭。</p>
+        <p>现在，你最喜欢家里的哪个角落？</p>
+      </div>
+    </div>
+</template>
+
+<script>
+  (() => {
+    const root = document.getElementById('postmarked-looks');
+    const content = document.getElementById('postmarked-look-content');
+    for (const phone of root.querySelectorAll('.pm-phone')) {
+      phone.append(content.content.cloneNode(true));
+      for (const button of phone.querySelectorAll('[data-show]')) {
+        button.addEventListener('click', () => {
+          const target = phone.querySelector(`[data-screen="${button.dataset.show}"]`);
+          for (const screen of phone.querySelectorAll('[data-screen]')) {
+            screen.hidden = screen !== target;
+          }
+          target.querySelector('button').focus();
+        });
+      }
+      if (globalThis.Tweak) {
+        const style = { accent: phone.dataset.accent };
+        const tweak = new Tweak({
+          container: phone,
+          onChange: () => phone.style.setProperty('--pm-accent', style.accent)
+        });
+        tweak.addColorPicker(style, 'accent', { label: '强调色', reference: '--pm-accent' });
+      }
+    }
+    content.remove();
+  })();
+</script>
